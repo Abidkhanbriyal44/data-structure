@@ -1,6 +1,6 @@
 # Abid Ali Mobile Shop Management System
 
-A complete desktop management system for a mobile phone shop, built for **Abid Ali** (Roll No. BSAIM-A-25-08, BS Artificial Intelligence, 3rd Semester Section A, University of Layyah). It manages IMEI-based phone inventory, accessories, purchases and suppliers, sales (POS), customers, repairs, warranty, installments (qist), expenses, reports, users and roles, and backup/restore — in one offline application.
+A complete desktop management system for a mobile phone shop, built for **Abid Ali** (Roll No. BSAI-A-20, BS Artificial Intelligence, 3rd Semester Section A, University of Layyah). It manages IMEI-based phone inventory, accessories, purchases and suppliers, sales (POS), customers, repairs, warranty, installments (qist), expenses, reports, users and roles, and backup/restore — in one offline application.
 
 ## Demo
 
@@ -168,7 +168,7 @@ All documents follow standard format: A4, 1-inch margins, Times New Roman 12pt, 
 ## Author
 
 **Abid Ali**
-Roll No. BSAIM-A-25-08
+Roll No. BSAI-A-20
 BS Artificial Intelligence, 3rd Semester, Section A
 Department of Artificial Intelligence, University of Layyah
 Submitted to: Sir Arshad
