@@ -4,7 +4,7 @@ A complete desktop management system for a mobile phone shop, built for **Abid A
 
 ## Demo
 
-Watch the demo video: [`Mobile-Shop-Demo.mp4`](Mobile-Shop-Demo.mp4)
+Watch the demo video on [LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7542994014040580096/), or download [`Mobile-Shop-Demo.mp4`](https://raw.githubusercontent.com/Abidkhanbriyal44/data-structure/main/Mobile-Shop-Demo.mp4) and play it on your phone/PC. (The GitHub mobile app shows MP4 files as code text; the file itself is a normal video.)
 
 ## Table of Contents
 
